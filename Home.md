@@ -1,1 +1,1 @@
-The goal is to create universal library for settings storage. This will include serialization to different formats, async operations and at some point Windows 8+ support for multiplatform applications. 
+The goal is to create universal library using C# for settings storage. This will include serialization to different formats, async operations and at some point Windows 8+ support for multiplatform applications. 
